@@ -2,7 +2,7 @@
   "appId": "com.dreamview.app",
   "appName": "DreamView",
   "server": {
-    "url": "https://dreamview-gilt.vercel.app",
+    "url": "https://dreamview-production.up.railway.app/",
     "cleartext": false
   },
   "webDir": "public"
