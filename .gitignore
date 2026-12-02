@@ -48,3 +48,4 @@ next-env.d.ts
 
 # pipeline
 pipeline.zip
+!.env.example
